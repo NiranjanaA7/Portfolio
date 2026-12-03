@@ -105,6 +105,50 @@
     color: rgb(145, 129, 204);
   }
 
+  /* Experience entries */
+  .job {
+    margin-bottom: 16px;
+  }
+
+  .job:last-child {
+    margin-bottom: 0;
+  }
+
+  .job .meta {
+    color: rgb(196, 181, 253);
+    font-size: 0.9em;
+  }
+
+  .job ul {
+    margin-top: 6px;
+  }
+
+  /* Skills */
+  .skills-list li {
+    margin-bottom: 6px;
+  }
+
+  /* Fun way of learning */
+  .learn-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+  }
+
+  .learn-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid rgb(145, 129, 204);
+  }
+
+  .learn-card p {
+    font-size: 0.9em;
+    margin-top: 6px;
+    color: rgb(196, 181, 253);
+  }
+
   /* Small screen styles */
   @media only screen and (max-width: 600px) {
     .categories {
@@ -178,26 +222,75 @@
   <div class="categories">
     <div class="category" onclick="filterSections('all', this)">Show All</div>
     <div class="category" onclick="filterSections('experience', this)">Experience</div>
+    <div class="category" onclick="filterSections('skills', this)">Skills</div>
+    <div class="category" onclick="filterSections('learning', this)">Fun Way of Learning</div>
     <div class="category" onclick="filterSections('contact-info', this)">Contact</div>
   </div>
   <div class="sections">
     <div class="section all profile">
       <h2>Profile</h2>
-      <p>Hi, I'm Niranjana A, a passionate data enthusiast with a Master's degree in Data Science. I have a knack for transforming raw information into actionable insights that drive business growth and innovation. With a keen interest in machine learning and natural language processing, I'm constantly exploring new ways to leverage data for impactful decision-making. My goal is to contribute to the ever-evolving field of data science and make a meaningful difference in the world of technology.</p>
-    </div> 
-    <div class="section all profile">  
+      <p>Hi, I'm Niranjana A, a Data Science postgraduate with two years of experience at Amazon in data validation, quality analysis and ML data operations. I like turning raw data into clear, trustworthy insights, and I have built hands-on projects in SQL, Power BI, DAX, Python and Excel, from a MySQL and Power BI sales dashboard to a salary-prediction app in Streamlit. I'm looking for Data Analyst or BI Analyst roles where I can keep learning and make data easy to understand.</p>
+    </div>
+    <div class="section all profile">
       <h2>Education</h2>
-      <p>Master's in Data Science from St. Joseph's College (Autonomous), Trichy</p>
-      <p>Bachelor's in Physics from Auxilium College of Arts and Science for Women, Regunathapuram</p>
+      <p><strong>Master of Science in Data Science</strong></p>
+      <p>St. Joseph's College (Autonomous), Trichy &middot; 2022 - 2024</p>
+      <p style="margin-top: 10px;"><strong>Bachelor of Science in Physics</strong></p>
+      <p>Auxilium College of Arts and Science for Women, Regunathapuram &middot; 2018 - 2021</p>
     </div>
     <div class="section experience">
       <h2>Experience</h2>
-      <p><strong>Data Science Internship</strong></p>
-      <p>St. Joseph's College (Autonomous), Trichy</p>
-      <p>January 2024 - March 2024</p>
-      <p><strong>Data Science Internship</strong></p>
-      <p>Menmozhi Technologies, Trichy</p>
-      <p>May 2023 - June 2023</p>
+      <div class="job">
+        <p><strong>ML Data Associate</strong></p>
+        <p class="meta">Amazon, Chennai &middot; October 2024 - October 2026</p>
+        <ul>
+          <li>Validated and quality-checked image and video datasets for machine learning projects (about 150+ images, ~100 segmentation images and ~60 videos per day across three workflows), following detailed guidelines.</li>
+          <li>Reviewed post-training model performance reports from data scientists, interpreting accuracy, precision, recall and F1-score against expected requirements.</li>
+          <li>Revalidated image and video samples when model performance fell short, investigating possible data-quality and labelling issues for the next training cycle.</li>
+          <li>Analyzed recurring data-quality issues and communicated findings to the team to support continuous quality improvement.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <p><strong>Data Science Internship</strong></p>
+        <p class="meta">St. Joseph's College (Autonomous), Trichy &middot; January 2024 - March 2024</p>
+      </div>
+      <div class="job">
+        <p><strong>Data Science Internship</strong></p>
+        <p class="meta">Menmozhi Technologies, Trichy &middot; May 2023 - June 2023</p>
+        <ul>
+          <li>Built a Python rule-based voice assistant with conditional logic and basic text processing in a 3-member team.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="section skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Data analysis:</strong> data cleaning, data validation, quality checks, exploratory data analysis, error analysis, feature engineering</li>
+        <li><strong>SQL (MySQL):</strong> joins, CTEs, window functions, views</li>
+        <li><strong>BI &amp; visualization:</strong> Power BI, DAX, data modeling, star schema, Tableau, Streamlit, Matplotlib</li>
+        <li><strong>Excel:</strong> XLOOKUP, pivot tables, Power Query, conditional formatting</li>
+        <li><strong>Python:</strong> pandas, NumPy, scikit-learn, regex</li>
+        <li><strong>Platforms:</strong> AWS S3, AWS SageMaker</li>
+      </ul>
+      <p style="margin-top: 12px;"><strong>Certifications:</strong> Google Data Analytics Professional Certificate (Coursera) &middot; Data Analysis with Python (Cognitive Class, IBM)</p>
+    </div>
+    <div class="section learning">
+      <h2>My Fun Way of Learning</h2>
+      <p>I learn statistics by turning formulas into small stories and drawing them by hand. If I can explain an idea with a giraffe, a burger or a cookie, I know I understand it. Here are three of my explainers.</p>
+      <div class="learn-grid">
+        <div class="learn-card">
+          <img src="ss/range.png" alt="Hand-drawn giraffe and mouse explaining range equals maximum height minus minimum height">
+          <p><strong>Range:</strong> the gap between the tallest giraffe and the smallest mouse (max - min).</p>
+        </div>
+        <div class="learn-card">
+          <img src="ss/iqr.png" alt="Hand-drawn burger explaining the interquartile range, Q3 minus Q1">
+          <p><strong>IQR:</strong> the "middle goodness" of the data, Q3 - Q1.</p>
+        </div>
+        <div class="learn-card">
+          <img src="ss/std-dev.png" alt="Hand-drawn cookies explaining variance and standard deviation">
+          <p><strong>Variance &amp; standard deviation:</strong> how far values sit from the mean. Variance squares the differences; standard deviation brings them back to real units.</p>
+        </div>
+      </div>
     </div>
     <div class="section all profile">
       <h2>Area of Interest</h2>
@@ -210,8 +303,8 @@
     </div>
     <div class="section contact-info">
       <h2>Contact Information</h2>
-      <p>Email: niranjanaasathambi@gmail.com</p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/niranjanaa77" target="_blank">LinkedIn Profile</a></p>
+      <p>Email: nir@gmail.com</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/niranjanaa" target="_blank">LinkedIn Profile</a></p>
       <p>GitHub: <a href="https://github.com/NiranjanaA7" target="_blank">GitHub Profile</a></p>
     </div>
   </div>
