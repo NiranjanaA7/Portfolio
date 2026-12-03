@@ -1,159 +1,159 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>E-Commerce Analytics Dashboard — SQL, Power BI & DAX</title>
-<link href="https://fonts.googleapis.com/css2?family=Teachers:wght@400;700&display=swap" rel="stylesheet"> 
-<style> 
-  /* General styles */ 
-  body { 
-    font-family: 'Teachers', sans-serif; 
-    margin: 0; 
-    padding: 0; 
-    background-color: black; 
-    color: white; 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
-    flex-direction: column; 
-    min-height: 100vh; 
-    overflow: auto; 
-  } 
- 
-  .frame { 
-    width: 90%; 
-    max-width: 800px; 
-    padding: 20px; 
-    border: 2px solid rgb(145, 129, 204); 
-    border-radius: 10px; 
-    margin-top: 20px; 
-  } 
- 
-  .header { 
-    text-align: center; 
-    margin-top: 20px; 
-  } 
- 
-  .header img { 
-    width: 130px; 
-    height: 130px; 
-    border-radius: 50%; 
-    cursor: pointer; 
-    transition: transform 0.3s, filter 0.3s; 
-  } 
- 
-  .header img:hover { 
-    transform: scale(1.1); 
-  } 
- 
-  .header img.enlarged { 
-    filter: hue-rotate(270deg); 
-  } 
- 
-  .project-details { 
-    text-align: left; 
-    margin-top: 20px; 
-    padding-right: 20px; 
-  } 
-  .project-details a { 
-    color: rgb(68, 40, 82); 
-  } 
- 
-  .project-details h2 { 
-    margin: 0 0 10px 0; 
-    color: white; 
-  } 
- 
-  .project-details p { 
-    margin: 0; 
-  } 
- 
-  .project-details img { 
-    max-width: 100%; 
-    height: auto; 
-    margin-bottom: 20px; 
-    border-radius: 6px; 
-    border: 1px solid rgb(145, 129, 204); 
-  } 
- 
-  /* Scroll-up arrow styles */ 
-  .scroll-up-arrow { 
-    position: fixed; 
-    bottom: 20px; 
-    right: 20px; 
-    background: rgb(68, 40, 82); 
-    color: white; 
-    border: none; 
-    border-radius: 50%; 
-    width: 40px; 
-    height: 40px; 
-    text-align: center; 
-    line-height: 40px; 
-    cursor: pointer; 
-    font-size: 20px; 
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); 
-    z-index: 1000; 
-  } 
- 
-  .scroll-up-arrow:hover { 
-    background: rgb(85, 51, 103); 
-  } 
- 
-  /* Small screen styles */ 
-  @media only screen and (max-width: 600px) { 
-    .frame { 
-      width: 95%; 
-      padding: 10px; 
-      margin-top: 10px; 
-    } 
- 
-    .header img { 
-      width: 100px; 
-      height: 100px; 
-    } 
- 
-    .project-details { 
-      padding-right: 10px; 
-    } 
- 
-    .project-details h2 { 
-      font-size: 1.2em; 
-    } 
- 
-    .project-details p { 
-      font-size: 1em; 
-    } 
- 
-    .project-details img { 
-      margin-bottom: 10px; 
-    } 
- 
-    .scroll-up-arrow { 
-      bottom: 10px; 
-      right: 10px; 
-      width: 30px; 
-      height: 30px; 
-      line-height: 30px; 
-      font-size: 16px; 
-    } 
-  } 
- 
-</style> 
-</head> 
-<body> 
-  <div class="header"> 
-    <a href="index.html"><img src="ss/r2.png" alt="Home" id="whale"></a> 
-     
-  </div> 
-  <div class="frame"> 
-    <div class="project-details"> 
-        <h2>🛒 E-Commerce Analytics Dashboard</h2> 
-        <p><strong>End-to-End Data Analytics Project | SQL → Power BI → DAX</strong></p> 
+<title>E-Commerce Analytics Dashboard — SQL, Power BI &amp; DAX</title>
+<link href="https://fonts.googleapis.com/css2?family=Teachers:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* General styles */
+  body {
+    font-family: 'Teachers', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow: auto;
+  }
 
-        <!-- Section: Overview --> 
-        <h3>📌 Project Overview</h3> 
-        <p>An end-to-end e-commerce analytics project that takes a relational SQL dataset (Customers, Orders, Products, Sales) through to a fully interactive Power BI dashboard. The project demonstrates the same analytical logic implemented twice — once in SQL, once in DAX — to show both skill sets working toward the same business questions.</p> 
+  .frame {
+    width: 90%;
+    max-width: 800px;
+    padding: 20px;
+    border: 2px solid rgb(145, 129, 204);
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .header {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .header img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+  }
+
+  .header img:hover {
+    transform: scale(1.1);
+  }
+
+  .header img.enlarged {
+    filter: hue-rotate(270deg);
+  }
+
+  .project-details {
+    text-align: left;
+    margin-top: 20px;
+    padding-right: 20px;
+  }
+  .project-details a {
+    color: rgb(68, 40, 82);
+  }
+
+  .project-details h2 {
+    margin: 0 0 10px 0;
+    color: white;
+  }
+
+  .project-details p {
+    margin: 0;
+  }
+
+  .project-details img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid rgb(145, 129, 204);
+  }
+
+  /* Scroll-up arrow styles */
+  .scroll-up-arrow {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: rgb(68, 40, 82);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+  }
+
+  .scroll-up-arrow:hover {
+    background: rgb(85, 51, 103);
+  }
+
+  /* Small screen styles */
+  @media only screen and (max-width: 600px) {
+    .frame {
+      width: 95%;
+      padding: 10px;
+      margin-top: 10px;
+    }
+
+    .header img {
+      width: 100px;
+      height: 100px;
+    }
+
+    .project-details {
+      padding-right: 10px;
+    }
+
+    .project-details h2 {
+      font-size: 1.2em;
+    }
+
+    .project-details p {
+      font-size: 1em;
+    }
+
+    .project-details img {
+      margin-bottom: 10px;
+    }
+
+    .scroll-up-arrow {
+      bottom: 10px;
+      right: 10px;
+      width: 30px;
+      height: 30px;
+      line-height: 30px;
+      font-size: 16px;
+    }
+  }
+
+</style>
+</head>
+<body>
+  <div class="header">
+    <a href="index.html"><img src="ss/r2.png" alt="Home" id="whale"></a>
+  </div>
+  <div class="frame">
+    <div class="project-details">
+        <h2>🛒 E-Commerce Analytics Dashboard</h2>
+        <p><strong>End-to-End Data Analytics Project | SQL → Power BI → DAX</strong></p>
+
+        <!-- Section: Overview -->
+        <h3>📌 Project Overview</h3>
+        <p>An end-to-end e-commerce analytics project that takes a relational SQL dataset (Customers, Orders, Products, Sales) through to a 3-page interactive Power BI dashboard. The same analytical logic is implemented twice, once in SQL and once in DAX, to show both skill sets working toward the same business questions.</p>
+        <p><strong>Dataset:</strong> sample e-commerce data (not a real business). Analysis covers January to September 2021; the source data ended on October 24, so the partial month was left out to keep monthly trends comparable.</p>
         <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>Raw E-Commerce Dataset
         ↓
 SQL Database (4 tables, 13 queries, 4 views)
@@ -164,82 +164,87 @@ Star Schema Data Model
         ↓
 DAX Measures + Date Table
         ↓
-3-Page Interactive Dashboard</code></pre> 
+3-Page Interactive Dashboard</code></pre>
 
-        <!-- Section: Business Problem --> 
-        <h3>🎯 Business Problem</h3> 
-        <p>An e-commerce business generates data across customers, orders, products, and transactions. This project turns that raw data into decision-ready insights, answering questions such as:</p> 
-        <ul> 
-            <li>How much revenue is the business generating, and is it growing month over month?</li> 
-            <li>Which customers and products drive the most revenue?</li> 
-            <li>How are customers distributed across spending segments, gender, and age?</li> 
-            <li>Who is the top customer in each state?</li> 
-            <li>Which product categories and individual products perform best?</li> 
-            <li>How does price relate to quantity sold?</li> 
-        </ul> 
+        <!-- Section: Key Findings -->
+        <h3>📊 Key Findings</h3>
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr><th>Metric</th><th>Result</th></tr>
+            <tr><td>Total revenue</td><td>379.90K across 360 orders</td></tr>
+            <tr><td>Average order value</td><td>about 1.06K</td></tr>
+            <tr><td>Active customers</td><td>217</td></tr>
+        </table>
+        <ul>
+            <li><strong>Revenue peaked in March 2021 (about 59K), fell to a low in May (about 31K), recovered into July, then declined in August and September.</strong> September was -19.2% month over month.</li>
+            <li><strong>Customers are mostly mid-tier:</strong> 125 medium spenders (57.6%), 65 low (30.0%) and 27 high spenders (12.4%).</li>
+            <li><strong>Revenue is split almost evenly across categories:</strong> Jackets 134.9K (35.5%), Shirts 124.5K (32.8%), Trousers 120.5K (31.7%).</li>
+            <li><strong>No single product dominates.</strong> The top 10 products each earn between about 12.7K and 13.8K, with Bomber (Jacket) first at 13.8K (about 3.6% of revenue).</li>
+            <li><strong>No single customer dominates.</strong> The top customer contributes about 2% of total revenue.</li>
+            <li>Customers are balanced by gender (36% / 33% / 31%) and spread across age bands, with 50-59 the largest.</li>
+        </ul>
+        <p><strong>What I would investigate next:</strong> the August to September decline, by category and by state, to see whether it is broad-based or concentrated.</p>
 
-        <!-- Section: Tools & Technologies --> 
-        <h3>🛠️ Tools & Technologies</h3> 
-        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;"> 
-            <tr> 
-                <th>Tool</th> 
-                <th>Purpose</th> 
-            </tr> 
-            <tr> 
-                <td>SQL</td> 
-                <td>Table design, joins, CTEs, window functions, views</td> 
-            </tr> 
-            <tr> 
-                <td>Power BI</td> 
-                <td>Data modeling, DAX, dashboard design</td> 
-            </tr> 
-            <tr> 
-                <td>DAX</td> 
-                <td>Measures, time intelligence, ranking, segmentation</td> 
-            </tr> 
-            <tr> 
-                <td>Power Query</td> 
-                <td>Data loading and transformation</td> 
-            </tr> 
-        </table> 
+        <!-- Section: Business Problem -->
+        <h3>🎯 Business Problem</h3>
+        <p>An e-commerce business generates data across customers, orders, products, and transactions. This project turns that raw data into decision-ready insights, answering questions such as:</p>
+        <ul>
+            <li>How much revenue is the business generating, and is it growing month over month?</li>
+            <li>Which customers and products drive the most revenue?</li>
+            <li>How are customers distributed across spending segments, gender, and age?</li>
+            <li>Who is the top customer in each state?</li>
+            <li>Which product categories and individual products perform best?</li>
+            <li>How do units sold compare with revenue across products?</li>
+        </ul>
 
-        <!-- Section: Database Design --> 
-        <h3>🗄️ Database Design</h3> 
-        <p>Four relational tables with primary/foreign key relationships:</p> 
-        <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>Customers ──customer_id──► Orders ──order_id──► Sales ◄──product_id── Products</code></pre> 
-        <ul> 
-            <li><strong>Customers</strong>: customer_id, customer_name, gender, age, city, state, country</li> 
-            <li><strong>Orders</strong>: order_id, customer_id, payment, order_date, delivery_date</li> 
-            <li><strong>Products</strong>: product_id, product_type, product_name, size, colour, price</li> 
-            <li><strong>Sales</strong>: sales_id, order_id, product_id, price_per_unit, quantity, total_price</li> 
-        </ul> 
+        <!-- Section: Tools & Technologies -->
+        <h3>🛠️ Tools &amp; Technologies</h3>
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr><th>Tool</th><th>Purpose</th></tr>
+            <tr><td>MySQL</td><td>Table design, joins, CTEs, window functions, views</td></tr>
+            <tr><td>Power BI</td><td>Data modeling and dashboard design</td></tr>
+            <tr><td>DAX</td><td>Measures, time intelligence, ranking, segmentation</td></tr>
+            <tr><td>Power Query</td><td>Data loading and transformation</td></tr>
+        </table>
 
-        <!-- Section: SQL Analysis --> 
-        <h3>🔍 SQL Analysis</h3> 
-        <p>13 analytical queries covering joins, a CTE-based customer segmentation model, and window functions:</p> 
+        <!-- Section: Database Design -->
+        <h3>🗄️ Database Design</h3>
+        <p>Four relational tables with primary/foreign key relationships:</p>
+        <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>Customers ──customer_id──► Orders ──order_id──► Sales ◄──product_id── Products</code></pre>
+        <ul>
+            <li><strong>Customers</strong>: customer_id, customer_name, gender, age, city, state, country</li>
+            <li><strong>Orders</strong>: order_id, customer_id, payment, order_date, delivery_date</li>
+            <li><strong>Products</strong>: product_id, product_type, product_name, size, colour, price</li>
+            <li><strong>Sales</strong>: sales_id, order_id, product_id, price_per_unit, quantity, total_price</li>
+        </ul>
+        <p>The Products table has one row per size and colour (1,260 rows) but only 36 distinct products by name and type, so rankings and charts are built at the name-and-type level.</p>
+
+        <!-- Section: SQL Analysis -->
+        <h3>🔍 SQL Analysis</h3>
+        <p>13 analytical queries covering joins, CTEs (customer segmentation and inactive customers), and window functions:</p>
         <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>RANK()        -- customer spending rank
-DENSE_RANK()  -- product ranking
+DENSE_RANK()  -- product ranking within each category
 ROW_NUMBER()  -- top customer per state (PARTITION BY state)
 LAG()         -- previous month revenue
-SUM() OVER()  -- running revenue</code></pre> 
-        <p>Four reusable views were also built (<code>vw_monthly_sales</code>, <code>vw_customer_summary</code>, <code>vw_product_summary</code>, <code>vw_kpi_summary</code>) and used as a <strong>QA/validation layer</strong> — see Key Decisions below.</p> 
+SUM() OVER()  -- running revenue</code></pre>
+        <p>Four reusable views were also built (<code>vw_monthly_sales</code>, <code>vw_customer_summary</code>, <code>vw_product_summary</code>, <code>vw_kpi_summary</code>) and used as a <strong>QA/validation layer</strong>: see Key Decisions and Validation below.</p>
 
-        <!-- Section: Power BI Data Model --> 
-        <h3>⭐ Power BI Data Model</h3> 
-        <p>A star schema was built using the <strong>raw tables</strong>, not the SQL views — this was a deliberate design decision (explained below).</p> 
+        <!-- Section: Power BI Data Model -->
+        <h3>⭐ Power BI Data Model</h3>
+        <p>A star schema was built using the <strong>raw tables</strong>, not the SQL views. This was a deliberate design decision (explained below).</p>
         <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>                 DateTable
                      │
                      ▼
-Customers ───► Orders ───► Sales ◄─── Products</code></pre> 
-        <ul> 
-            <li>One-to-many, single-direction relationships</li> 
-            <li>Dedicated <code>DateTable</code> built via <code>CALENDAR()</code>, marked as an official Date Table to support time intelligence</li> 
-            <li>Dataset spans <strong>January 2021 – October 2021</strong></li> 
-        </ul> 
+Customers ───► Orders ───► Sales ◄─── Products</code></pre>
+        <ul>
+            <li>One-to-many, single-direction relationships</li>
+            <li>Dedicated <code>DateTable</code> built with <code>CALENDAR()</code> and related to <code>Orders[order_date]</code> to support time intelligence</li>
+        </ul>
 
-        <!-- Section: DAX Measures --> 
-        <h3>🧮 Key DAX Measures</h3> 
+        <!-- Section: DAX Measures -->
+        <h3>🧮 Key DAX Measures</h3>
         <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>Total Revenue = SUM(Sales[total_price])
+
+Total Orders = DISTINCTCOUNT(Sales[order_id])
 
 Active Customers = DISTINCTCOUNT(Orders[customer_id])
 
@@ -257,98 +262,124 @@ CALCULATE([Total Revenue], DATEADD(DateTable[Date], -1, MONTH))
 MoM Growth % =
 DIVIDE([Total Revenue] - [Previous Month Revenue], [Previous Month Revenue])
 
+MoM Growth % (Latest) =
+VAR LastOrder  = MAX(Orders[order_date])
+VAR MonthStart = DATE(YEAR(LastOrder), MONTH(LastOrder), 1)
+VAR CurRev =
+    CALCULATE([Total Revenue], ALL(DateTable),
+        Orders[order_date] &gt;= MonthStart, Orders[order_date] &lt;= LastOrder)
+VAR PrevRev =
+    CALCULATE([Total Revenue], ALL(DateTable),
+        Orders[order_date] &gt;= EDATE(MonthStart, -1),
+        Orders[order_date] &lt;= EOMONTH(MonthStart, -1))
+RETURN DIVIDE(CurRev - PrevRev, PrevRev)
+
 Product Rank =
-RANKX(ALL(Products[product_name]), [Total Revenue], , DESC, Dense)
+RANKX(ALL(Products[product_name]), [Total Revenue], , DESC, Dense)</code></pre>
+        <p><code>Product Rank</code> keeps the product-type filter from the table visual, so products are ranked <strong>within each category</strong> (rank 1 appears once per category).</p>
+        <p><strong>Calculated columns</strong></p>
+        <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>Customer Spending Category =   -- calculated column on the customers table
+VAR CustomerRevenue = CALCULATE([Total Revenue])
+RETURN
+    SWITCH(
+        TRUE(),
+        CustomerRevenue &gt; 3000, "High Spender",
+        CustomerRevenue &gt;= 1000, "Medium Spender",
+        "Low Spender"
+    )
 
-Spending Category =
-SWITCH(
-    TRUE(),
-    [Total Revenue] &gt; 3000, "High Spender",
-    [Total Revenue] &gt;= 1000, "Medium Spender",
-    "Low Spender"
-)</code></pre> 
+Product Label = Products[product_name] &amp; " (" &amp; Products[product_type] &amp; ")"
 
-        <h3>SQL → DAX Mapping</h3> 
-        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;"> 
-            <tr> 
-                <th>Business Logic</th> 
-                <th>SQL</th> 
-                <th>Power BI / DAX</th> 
-            </tr> 
-            <tr> 
-                <td>Running Revenue</td> 
-                <td><code>SUM() OVER()</code></td> 
-                <td><code>Running Revenue</code></td> 
-            </tr> 
-            <tr> 
-                <td>Month-over-Month</td> 
-                <td><code>LAG()</code></td> 
-                <td><code>Previous Month Revenue</code>, <code>MoM Growth %</code></td> 
-            </tr> 
-            <tr> 
-                <td>Product Ranking</td> 
-                <td><code>DENSE_RANK()</code></td> 
-                <td><code>Product Rank</code></td> 
-            </tr> 
-            <tr> 
-                <td>Customer Segmentation</td> 
-                <td><code>CASE</code> + <code>RANK()</code></td> 
-                <td><code>Spending Category</code></td> 
-            </tr> 
-            <tr> 
-                <td>Top Customer per State</td> 
-                <td><code>ROW_NUMBER()</code> + <code>PARTITION BY</code></td> 
-                <td>Table visual, ranked by state</td> 
-            </tr> 
-        </table> 
+Age Band =
+SWITCH(TRUE(),
+    customers[age] &lt; 30, "20-29",
+    customers[age] &lt; 40, "30-39",
+    customers[age] &lt; 50, "40-49",
+    customers[age] &lt; 60, "50-59",
+    customers[age] &lt; 70, "60-69",
+    "70-80")</code></pre>
+        <p><code>Customer Spending Category</code> is a calculated column, so each customer's segment is based on their total revenue over the whole period and does not change with the month slicer.</p>
 
-        <!-- Section: Key Decisions --> 
-        <h3>🎨 Key Decisions</h3> 
-        <p><strong>Why raw tables instead of SQL views for the data model?</strong><br> 
-        The four SQL views are pre-aggregated, which freezes their grain and blocks re-slicing by filters like date range or product type. Row-level detail (needed for future drillthrough) only exists in the raw <code>Sales</code> table. The views were kept in the SQL script and used to cross-check DAX measure totals as a validation step, rather than feeding the model directly.</p> 
-        <p><strong>Design system:</strong> consistent dark-mode theme, custom "Vintage Violet" palette (<code>#9F5F9F</code>, <code>#C8A2C8</code>, <code>#8A496B</code>, <code>#DABFD4</code>, <code>#7C5C6F</code>), applied via a shared Power BI theme file across all pages.</p> 
+        <h3>SQL → DAX Mapping</h3>
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr><th>Business Logic</th><th>SQL</th><th>Power BI / DAX</th></tr>
+            <tr><td>Running Revenue</td><td><code>SUM() OVER()</code></td><td><code>Running Revenue</code></td></tr>
+            <tr><td>Month-over-Month</td><td><code>LAG()</code></td><td><code>Previous Month Revenue</code>, <code>MoM Growth %</code></td></tr>
+            <tr><td>Product Ranking</td><td><code>DENSE_RANK()</code> with <code>PARTITION BY product_type</code></td><td><code>Product Rank</code></td></tr>
+            <tr><td>Customer Segmentation</td><td><code>CASE</code> + <code>RANK()</code></td><td><code>Customer Spending Category</code></td></tr>
+            <tr><td>Top Customer per State</td><td><code>ROW_NUMBER()</code> + <code>PARTITION BY</code></td><td>Table visual, one top customer per state</td></tr>
+        </table>
 
-        <!-- Section: Dashboard Pages --> 
-        <h3>📈 Dashboard Pages</h3> 
+        <!-- Section: Key Decisions -->
+        <h3>🎨 Key Decisions</h3>
+        <p><strong>Why raw tables instead of SQL views for the data model?</strong><br>
+        The four SQL views are pre-aggregated, which freezes their grain and blocks re-slicing by filters like date range or product type. Row-level detail (needed for future drillthrough) only exists in the raw <code>Sales</code> table. The views were kept in the SQL script and used to cross-check DAX measure totals as a validation step, rather than feeding the model directly.</p>
+        <p><strong>Why revenue comes from <code>Sales[total_price]</code>, not <code>Orders.payment</code>:</strong> the two do not reconcile (about 13.35M vs 410.6K across the full dataset before October was removed). Revenue is defined once, as <code>SUM(Sales[total_price])</code>, in both SQL and DAX, and <code>payment</code> is excluded from all calculations.</p>
+        <p><strong>Design system:</strong> consistent dark-mode theme, custom "Vintage Violet" palette (<code>#9F5F9F</code>, <code>#C8A2C8</code>, <code>#8A496B</code>, <code>#DABFD4</code>, <code>#7C5C6F</code>), applied across all pages.</p>
 
-        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">1️⃣ Executive Summary</h4> 
-        <p>High-level business health at a glance.</p> 
-        <img src="ss/Executive%20Summary.png" alt="Executive Summary dashboard page"> 
-        <ul> 
-            <li>KPI row: Total Revenue, Total Orders, Average Order Value, Active Customers, MoM Growth %</li> 
-            <li>Revenue & Running Revenue trend (dual-axis line chart)</li> 
-            <li>Revenue by Product Type</li> 
-            <li>Revenue by State</li> 
-            <li>MonthYear slicer</li> 
-        </ul> 
+        <!-- Section: Validation & Fixes -->
+        <h3>✅ Validation &amp; Fixes</h3>
+        <p>Checks made while reviewing the dashboard, and what they changed:</p>
+        <ul>
+            <li><strong>MoM KPI card:</strong> with no month selected, the original measure compared the whole period with a shifted copy of itself and showed +8.1% while revenue was falling. I added <code>MoM Growth % (Latest)</code>, which compares the latest month with the one before it. The card now shows -19.2% (September vs August).</li>
+            <li><strong>Duplicate product names:</strong> the same product name (for example, Denim) exists under two product types, and charts grouped by name merged them into one inflated bar. I added <code>Product Label</code> (name plus type) so each product is counted separately.</li>
+            <li><strong>Misleading totals:</strong> removed a table total that summed only the rows shown, and grouped single ages into age bands to make the age chart readable.</li>
+            <li><strong>Revenue definition:</strong> <code>Orders.payment</code> does not reconcile with <code>Sales.total_price</code>, so my first KPI view and top-customers query (which used <code>payment</code>) were rebuilt on <code>total_price</code>.</li>
+            <li><strong>Product ranking grain:</strong> the first ranking query ranked every size and colour variant. It now groups by name and type and ranks within each category, matching the DAX measure.</li>
+            <li><strong>Partial month excluded:</strong> the data ended on October 24, so the partial month (Oct 1&ndash;24) was left out. The dataset used for the database and the dashboard covers January 1 to September 30, 2021, so SQL and Power BI report on the same period.</li>
+            <li><strong>Cross-page reconciliation:</strong> gender, spending segments and age bands each add up to the 217 active customers, and category revenue adds up to the 379.90K total.</li>
+        </ul>
+        <p><strong>SQL results vs dashboard (Jan–Sep 2021)</strong></p>
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+            <tr><th>Check</th><th>SQL</th><th>Dashboard</th></tr>
+            <tr><td>Revenue / orders / average order value</td><td>379,902 / 360 / 1,055.28</td><td>379.90K / 360 / 1.06K</td></tr>
+            <tr><td>Customers</td><td>215 with sales lines (KPI view)</td><td>217 active (counted from the Orders table; 4 orders have no sales lines)</td></tr>
+            <tr><td>September month-over-month</td><td>-8,194 (-19.2%)</td><td>-19.2%</td></tr>
+            <tr><td>Category revenue</td><td>Jacket 134,896, Shirt 124,546, Trousers 120,460</td><td>Same</td></tr>
+            <tr><td>Top customer per state</td><td>8 states</td><td>Same</td></tr>
+            <tr><td>Rank 1 per category</td><td>Bomber 13,800, Casual Slim Fit 13,209, Cropped 12,650</td><td>Same</td></tr>
+            <tr><td>Spending segments (High / Medium / Low)</td><td>27 / 125 / 63</td><td>27 / 125 / 65 (2 customers with no revenue count as Low)</td></tr>
+        </table>
 
-        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">2️⃣ Customer Analytics</h4> 
-        <p>Who buys, and who matters most.</p> 
-        <img src="ss/Customer%20Analytics.png" alt="Customer Analytics dashboard page"> 
-        <ul> 
-            <li>Top 10 Customers by Revenue</li> 
-            <li>Gender Distribution</li> 
-            <li>Customer Spending Segments (High / Medium / Low)</li> 
-            <li>Customer Age Distribution</li> 
-            <li>Top Customer per State (table — direct output of the SQL <code>ROW_NUMBER()</code> + <code>PARTITION BY</code> query)</li> 
-        </ul> 
+        <!-- Section: Dashboard Pages -->
+        <h3>📈 Dashboard Pages</h3>
 
-        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">3️⃣ Product Analytics</h4> 
-        <p>What's driving performance on the product side.</p> 
-        <img src="ss/Product%20Analytics.png" alt="Product Analytics dashboard page"> 
-        <ul> 
-            <li>Top 10 Products by Revenue</li> 
-            <li>Product Performance Ranking (table with <code>Product Rank</code>)</li> 
-            <li>Quantity vs Revenue by Product</li> 
-            <li>Revenue by Product Category</li> 
-        </ul> 
+        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">1️⃣ Executive Summary</h4>
+        <p>High-level business health at a glance.</p>
+        <img src="ss/Executive%20Summary.png" alt="Executive Summary dashboard page">
+        <ul>
+            <li>KPI row: Total Revenue, Total Orders, Average Order Value, Active Customers, MoM Growth % (latest month)</li>
+            <li>Revenue &amp; Running Revenue trend (dual-axis line chart)</li>
+            <li>MoM Growth % by month</li>
+            <li>Revenue by Product Type</li>
+            <li>Revenue by State</li>
+            <li>MonthYear slicer</li>
+        </ul>
 
-        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">4️⃣ Customer Drillthrough — Coming soon</h4> 
-        <p>A planned drillthrough page for per-customer order history and purchase detail.</p> 
+        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">2️⃣ Customer Analytics</h4>
+        <p>Who buys, and who matters most.</p>
+        <img src="ss/Customer%20Analytics.png" alt="Customer Analytics dashboard page">
+        <ul>
+            <li>Top 10 Customers by Revenue</li>
+            <li>Customer Spending Segments (High / Medium / Low)</li>
+            <li>Customer Age Distribution (by age band)</li>
+            <li>Gender Distribution</li>
+            <li>Top Customer by State (mirrors the SQL <code>ROW_NUMBER()</code> + <code>PARTITION BY</code> query)</li>
+        </ul>
 
-        <!-- Section: Project Structure --> 
-        <h3>📁 Project Structure</h3> 
-        <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>E-Commerce-Analytics-Project
+        <h4 style="color: rgb(196,181,253); margin: 14px 0 6px 0;">3️⃣ Product Analytics</h4>
+        <p>What's driving performance on the product side.</p>
+        <img src="ss/Product%20Analytics.png" alt="Product Analytics dashboard page">
+        <ul>
+            <li>Top 10 Products by Revenue</li>
+            <li>Product Performance Ranking (rank within each category)</li>
+            <li>Quantity vs Revenue by Product</li>
+            <li>Revenue by Product Category</li>
+        </ul>
+
+        <!-- Section: Project Structure -->
+        <h3>📁 Project Structure</h3>
+        <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>E-Commerce-Analytics-Dashboard
 │
 ├── SQL
 │   └── ecommerce_analysis.sql
@@ -356,53 +387,53 @@ SWITCH(
 ├── PowerBI
 │   └── E-Commerce_Analytics_Dashboard.pbix
 │
-├── ss
-│   ├── Executive Summary.png
-│   ├── Customer Analytics.png
-│   └── Product Analytics.png
+├── img
+│   ├── Executive_Summary.png
+│   ├── Customer_Analytics.png
+│   └── Product_Analytics.png
 │
-└── README.md</code></pre> 
+└── README.md</code></pre>
 
-        <!-- Section: Next Steps --> 
-        <h3>🚀 Planned Next Steps</h3> 
-        <ul> 
-            <li>Customer drillthrough page (order history, purchase detail)</li> 
-            <li>Bookmark-based page navigation</li> 
-            <li>RFM customer segmentation</li> 
-            <li>Field parameters / metric toggle</li> 
-            <li>Power BI Service publishing</li> 
-        </ul> 
+        <!-- Section: Next Steps -->
+        <h3>🚀 Planned Next Steps</h3>
+        <ul>
+            <li>Customer drillthrough page (order history, purchase detail)</li>
+            <li>Bookmark-based page navigation</li>
+            <li>RFM customer segmentation</li>
+            <li>Field parameters / metric toggle</li>
+            <li>Power BI Service publishing</li>
+        </ul>
 
-        <!-- Section: Skills Demonstrated --> 
-        <h3>💼 Skills Demonstrated</h3> 
+        <!-- Section: Skills Demonstrated -->
+        <h3>💼 Skills Demonstrated</h3>
         <pre style="background: rgba(145,129,204,0.1); border: 1px solid rgb(145,129,204); border-radius: 8px; padding: 14px; overflow-x: auto; white-space: pre-wrap;"><code>SQL · Joins · CTEs · Window Functions · SQL Views
 Power BI · Data Modeling · Star Schema · DAX · Time Intelligence
-Data Visualization · Business Analysis · Dashboard Design</code></pre> 
+Data Validation · Data Visualization · Business Analysis · Dashboard Design</code></pre>
 
-        <p><strong>Conclusion:</strong> An end-to-end e-commerce analytics project demonstrating the full workflow from relational SQL analysis through Power BI data modeling, DAX, and interactive dashboard design across customer, product, and executive-level views.</p> 
-    </div> 
-  </div> 
- 
-  <script> 
-    const whaleImage = document.getElementById('whale'); 
-    let isEnlarged = false; 
- 
-    whaleImage.addEventListener('click', function() { 
-      isEnlarged = !isEnlarged; 
-      if (isEnlarged) { 
-        whaleImage.classList.add('enlarged'); 
-      } else { 
-        whaleImage.classList.remove('enlarged'); 
-      } 
-    }); 
- 
-    function scrollToTop() { 
-        window.scrollTo({ top: 0, behavior: 'smooth' }); 
-    } 
-  </script> 
- 
-  <!-- Scroll up arrow icon --> 
-  <div class="scroll-up-arrow" onclick="scrollToTop()">^</div> 
- 
-</body> 
+        <p><strong>Conclusion:</strong> An end-to-end e-commerce analytics project demonstrating the full workflow from relational SQL analysis through Power BI data modeling, DAX, and interactive dashboard design across customer, product, and executive-level views, with the dashboard figures checked against SQL results.</p>
+    </div>
+  </div>
+
+  <script>
+    const whaleImage = document.getElementById('whale');
+    let isEnlarged = false;
+
+    whaleImage.addEventListener('click', function() {
+      isEnlarged = !isEnlarged;
+      if (isEnlarged) {
+        whaleImage.classList.add('enlarged');
+      } else {
+        whaleImage.classList.remove('enlarged');
+      }
+    });
+
+    function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+  <!-- Scroll up arrow icon -->
+  <div class="scroll-up-arrow" onclick="scrollToTop()">^</div>
+
+</body>
 </html>
